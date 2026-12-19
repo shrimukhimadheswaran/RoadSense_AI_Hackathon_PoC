@@ -1,0 +1,82 @@
+[
+  {
+    "id": "C01",
+    "condition": "Dry tarmac",
+    "grip_label": "Baseline",
+    "curvature": "straight",
+    "construction": false,
+    "description": "Good demo surface"
+  },
+  {
+    "id": "C02",
+    "condition": "Damp tarmac",
+    "grip_label": "Reduced",
+    "curvature": "gentle",
+    "construction": false,
+    "description": "Light dampness"
+  },
+  {
+    "id": "C03",
+    "condition": "Wet tarmac",
+    "grip_label": "Cautious",
+    "curvature": "moderate",
+    "construction": false,
+    "description": "Rainfall accumulation"
+  },
+  {
+    "id": "C04",
+    "condition": "Loose gravel",
+    "grip_label": "Reduced",
+    "curvature": "sharp",
+    "construction": true,
+    "description": "Unsealed section"
+  },
+  {
+    "id": "C05",
+    "condition": "Pothole damage",
+    "grip_label": "Cautious",
+    "curvature": "straight",
+    "construction": false,
+    "description": "Irregular road edge"
+  },
+  {
+    "id": "C06",
+    "condition": "Flooded shoulder",
+    "grip_label": "High caution",
+    "curvature": "gentle",
+    "construction": false,
+    "description": "Water over road edge"
+  },
+  {
+    "id": "C07",
+    "condition": "Icy patch",
+    "grip_label": "Very high caution",
+    "curvature": "moderate",
+    "construction": false,
+    "description": "Localized freeze"
+  },
+  {
+    "id": "C08",
+    "condition": "Packed snow",
+    "grip_label": "Very high caution",
+    "curvature": "sharp",
+    "construction": false,
+    "description": "Snow-covered road"
+  },
+  {
+    "id": "C09",
+    "condition": "Construction surface",
+    "grip_label": "Cautious",
+    "curvature": "straight",
+    "construction": true,
+    "description": "Temporary road treatment"
+  },
+  {
+    "id": "C10",
+    "condition": "Rough pavement",
+    "grip_label": "Reduced",
+    "curvature": "gentle",
+    "construction": false,
+    "description": "Uneven paved section"
+  }
+]

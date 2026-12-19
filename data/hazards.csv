@@ -1,0 +1,31 @@
+id,type,severity,distance_km,route_ids,lat,lon,road_name,verified,confidence_label,curvature,surface,weather,visibility_m,construction,road_type
+H01,Sharp curve,2,0.22,"[""R1""]",54.88,-2.12,North Ridge Approach,False,Predefined demo record,sharp,dry,clear,1200,False,rural road
+H02,Road construction,3,0.26,"[""R2""]",54.88435,-2.116802,West Fell Link,True,Predefined demo record,gentle,damp,heavy rain,450,True,rural road
+H03,Slippery road,4,0.3,"[""R3""]",54.8887,-2.116545,Pine Hollow,True,Predefined demo record,moderate,wet,heavy rain,900,False,rural road
+H04,Speed limit change,5,0.22,"[""R4""]",54.89305,-2.119464,Reservoir Road,True,Predefined demo record,sharp,gravel,fog,250,False,rural road
+H05,Pothole,3,0.26,"[""R5""]",54.8974,-2.122876,High Fell Route,False,Predefined demo record,straight,damaged,light rain,650,False,rural road
+H06,Poor visibility,4,0.59,"[""R1""]",54.90175,-2.123644,South Moor Spur,True,Predefined demo record,gentle,dry,clear,1200,False,rural road
+H07,Flooded shoulder,2,0.51,"[""R2""]",54.9061,-2.121062,Granite Cut,True,Predefined demo record,moderate,damp,heavy rain,450,False,rural road
+H08,Loose gravel,3,0.55,"[""R3""]",54.88145,-2.118757,Heather Vale,True,Predefined demo record,sharp,wet,cloudy,900,False,minor highway
+H09,Animal crossing,4,0.59,"[""R4""]",54.8858,-2.116307,Moorland Crossing,False,Predefined demo record,straight,wet,fog,250,False,minor highway
+H10,Accident-prone area,5,0.51,"[""R5""]",54.89015,-2.117252,Cairn Pass,True,Predefined demo record,gentle,damaged,light rain,650,False,minor highway
+H11,Sharp curve,3,0.84,"[""R1""]",54.8945,-2.120724,Birchwood Rise,True,Predefined demo record,sharp,dry,heavy rain,1200,False,minor highway
+H12,Road construction,4,0.88,"[""R2""]",54.89885,-2.12353,Mill Creek Road,True,Predefined demo record,sharp,damp,heavy rain,450,True,minor highway
+H13,Slippery road,2,0.8,"[""R3""]",54.9032,-2.123091,Windmill Straight,False,Predefined demo record,straight,wet,cloudy,900,False,minor highway
+H14,Speed limit change,3,0.84,"[""R4""]",54.90755,-2.11981,Valley Return,True,Predefined demo record,gentle,gravel,fog,250,False,minor highway
+H15,Pothole,4,0.88,"[""R5""]",54.8829,-2.11765,Old Quarry Road,True,Predefined demo record,moderate,wet,light rain,650,False,mountain pass
+H16,Poor visibility,5,1.09,"[""R1""]",54.88725,-2.116217,Riverside Bend,True,Predefined demo record,sharp,dry,clear,1200,False,mountain pass
+H17,Flooded shoulder,3,1.13,"[""R2""]",54.8916,-2.118262,East Farm Track,False,Predefined demo record,straight,damp,heavy rain,450,False,mountain pass
+H18,Loose gravel,4,1.17,"[""R3""]",54.89595,-2.121905,Stonebridge Lane,True,Predefined demo record,gentle,wet,cloudy,900,False,mountain pass
+H19,Animal crossing,2,1.09,"[""R4""]",54.9003,-2.123796,Greystone Way,True,Predefined demo record,moderate,gravel,heavy rain,250,False,mountain pass
+H20,Accident-prone area,3,1.13,"[""R5""]",54.90465,-2.122197,Beacon Hill Road,True,Predefined demo record,sharp,damaged,light rain,650,False,mountain pass
+H21,Sharp curve,4,1.46,"[""R1""]",54.88,-2.12,North Ridge Approach,False,Predefined demo record,sharp,wet,clear,1200,False,rural road
+H22,Road construction,5,1.38,"[""R2""]",54.88435,-2.116802,West Fell Link,True,Predefined demo record,gentle,damp,heavy rain,450,True,rural road
+H23,Slippery road,3,1.42,"[""R3""]",54.8887,-2.116545,Pine Hollow,True,Predefined demo record,moderate,wet,cloudy,900,False,rural road
+H24,Speed limit change,4,1.46,"[""R4""]",54.89305,-2.119464,Reservoir Road,True,Predefined demo record,sharp,gravel,fog,250,False,rural road
+H25,Pothole,2,1.38,"[""R5""]",54.8974,-2.122876,High Fell Route,False,Predefined demo record,straight,damaged,light rain,650,False,rural road
+H26,Poor visibility,3,1.71,"[""R1""]",54.90175,-2.123644,South Moor Spur,True,Predefined demo record,gentle,dry,clear,1200,False,rural road
+H27,Flooded shoulder,4,1.75,"[""R2""]",54.9061,-2.121062,Granite Cut,True,Predefined demo record,moderate,wet,heavy rain,450,False,rural road
+H28,Loose gravel,5,1.67,"[""R3""]",54.88145,-2.118757,Heather Vale,True,Predefined demo record,sharp,wet,cloudy,900,False,minor highway
+H29,Animal crossing,3,1.71,"[""R4""]",54.8858,-2.116307,Moorland Crossing,False,Predefined demo record,straight,gravel,fog,250,False,minor highway
+H30,Accident-prone area,4,1.75,"[""R5""]",54.89015,-2.117252,Cairn Pass,True,Predefined demo record,gentle,damaged,light rain,650,False,minor highway

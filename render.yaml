@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: roadsense-ai
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    disk:
+      name: roadsense-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_URL
+        value: /var/data/roadsense.db

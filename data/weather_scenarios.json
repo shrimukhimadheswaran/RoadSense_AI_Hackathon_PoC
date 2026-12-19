@@ -1,0 +1,72 @@
+[
+  {
+    "id": "W01",
+    "condition": "Clear",
+    "rain_intensity": 0,
+    "visibility_m": 15000,
+    "description": "Bright, unobstructed demo conditions"
+  },
+  {
+    "id": "W02",
+    "condition": "Cloudy",
+    "rain_intensity": 0,
+    "visibility_m": 10000,
+    "description": "Overcast demo scenario"
+  },
+  {
+    "id": "W03",
+    "condition": "Light rain",
+    "rain_intensity": 2,
+    "visibility_m": 6000,
+    "description": "Intermittent rain, damp surface"
+  },
+  {
+    "id": "W04",
+    "condition": "Heavy rain",
+    "rain_intensity": 5,
+    "visibility_m": 1800,
+    "description": "Heavy rain, reduced grip"
+  },
+  {
+    "id": "W05",
+    "condition": "Fog",
+    "rain_intensity": 0,
+    "visibility_m": 260,
+    "description": "Dense fog; very limited sightline"
+  },
+  {
+    "id": "W06",
+    "condition": "Drizzle",
+    "rain_intensity": 1,
+    "visibility_m": 4200,
+    "description": "Fine drizzle, wet patches"
+  },
+  {
+    "id": "W07",
+    "condition": "Snow",
+    "rain_intensity": 3,
+    "visibility_m": 900,
+    "description": "Snowfall; low visibility"
+  },
+  {
+    "id": "W08",
+    "condition": "Strong wind",
+    "rain_intensity": 0,
+    "visibility_m": 5000,
+    "description": "Crosswind on exposed road"
+  },
+  {
+    "id": "W09",
+    "condition": "Mist",
+    "rain_intensity": 0,
+    "visibility_m": 750,
+    "description": "Low cloud and mist"
+  },
+  {
+    "id": "W10",
+    "condition": "Freezing rain",
+    "rain_intensity": 4,
+    "visibility_m": 1100,
+    "description": "Icy surface risk"
+  }
+]

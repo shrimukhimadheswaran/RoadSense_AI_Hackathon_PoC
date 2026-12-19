@@ -1,0 +1,92 @@
+[
+  {
+    "id": "J01",
+    "route_id": "R1",
+    "score": 88,
+    "warnings": 1,
+    "adjustments": 1,
+    "condition": "Clear",
+    "duration_min": 18
+  },
+  {
+    "id": "J02",
+    "route_id": "R2",
+    "score": 81,
+    "warnings": 2,
+    "adjustments": 2,
+    "condition": "Light rain",
+    "duration_min": 21
+  },
+  {
+    "id": "J03",
+    "route_id": "R3",
+    "score": 74,
+    "warnings": 3,
+    "adjustments": 3,
+    "condition": "Fog",
+    "duration_min": 24
+  },
+  {
+    "id": "J04",
+    "route_id": "R4",
+    "score": 67,
+    "warnings": 4,
+    "adjustments": 1,
+    "condition": "Wet surface",
+    "duration_min": 27
+  },
+  {
+    "id": "J05",
+    "route_id": "R5",
+    "score": 60,
+    "warnings": 1,
+    "adjustments": 2,
+    "condition": "Construction",
+    "duration_min": 30
+  },
+  {
+    "id": "J06",
+    "route_id": "R1",
+    "score": 84,
+    "warnings": 2,
+    "adjustments": 3,
+    "condition": "Mixed conditions",
+    "duration_min": 33
+  },
+  {
+    "id": "J07",
+    "route_id": "R2",
+    "score": 77,
+    "warnings": 3,
+    "adjustments": 1,
+    "condition": "Clear",
+    "duration_min": 36
+  },
+  {
+    "id": "J08",
+    "route_id": "R3",
+    "score": 70,
+    "warnings": 4,
+    "adjustments": 2,
+    "condition": "Light rain",
+    "duration_min": 39
+  },
+  {
+    "id": "J09",
+    "route_id": "R4",
+    "score": 63,
+    "warnings": 1,
+    "adjustments": 3,
+    "condition": "Fog",
+    "duration_min": 42
+  },
+  {
+    "id": "J10",
+    "route_id": "R5",
+    "score": 87,
+    "warnings": 2,
+    "adjustments": 1,
+    "condition": "Wet surface",
+    "duration_min": 45
+  }
+]

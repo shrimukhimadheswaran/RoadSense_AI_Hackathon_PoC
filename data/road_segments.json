@@ -1,0 +1,322 @@
+[
+  {
+    "id": "S01",
+    "road_name": "North Ridge Approach",
+    "official_speed_limit": 80,
+    "road_type": "rural road",
+    "curvature": "straight",
+    "surface": "dry",
+    "visibility_m": 1200,
+    "weather": "clear",
+    "construction": false,
+    "lat": 54.88,
+    "lon": -2.12,
+    "route_ids": [
+      "R1"
+    ]
+  },
+  {
+    "id": "S02",
+    "road_name": "Heather Vale",
+    "official_speed_limit": 60,
+    "road_type": "minor highway",
+    "curvature": "sharp",
+    "surface": "wet",
+    "visibility_m": 900,
+    "weather": "cloudy",
+    "construction": false,
+    "lat": 54.88145,
+    "lon": -2.118757,
+    "route_ids": [
+      "R2"
+    ]
+  },
+  {
+    "id": "S03",
+    "road_name": "Old Quarry Road",
+    "official_speed_limit": 60,
+    "road_type": "mountain pass",
+    "curvature": "moderate",
+    "surface": "damaged",
+    "visibility_m": 650,
+    "weather": "light rain",
+    "construction": false,
+    "lat": 54.8829,
+    "lon": -2.11765,
+    "route_ids": [
+      "R3"
+    ]
+  },
+  {
+    "id": "S04",
+    "road_name": "West Fell Link",
+    "official_speed_limit": 60,
+    "road_type": "rural road",
+    "curvature": "gentle",
+    "surface": "damp",
+    "visibility_m": 450,
+    "weather": "heavy rain",
+    "construction": false,
+    "lat": 54.88435,
+    "lon": -2.116802,
+    "route_ids": [
+      "R4"
+    ]
+  },
+  {
+    "id": "S05",
+    "road_name": "Moorland Crossing",
+    "official_speed_limit": 80,
+    "road_type": "minor highway",
+    "curvature": "straight",
+    "surface": "gravel",
+    "visibility_m": 250,
+    "weather": "fog",
+    "construction": false,
+    "lat": 54.8858,
+    "lon": -2.116307,
+    "route_ids": [
+      "R5"
+    ]
+  },
+  {
+    "id": "S06",
+    "road_name": "Riverside Bend",
+    "official_speed_limit": 60,
+    "road_type": "mountain pass",
+    "curvature": "sharp",
+    "surface": "dry",
+    "visibility_m": 1200,
+    "weather": "clear",
+    "construction": false,
+    "lat": 54.88725,
+    "lon": -2.116217,
+    "route_ids": [
+      "R1"
+    ]
+  },
+  {
+    "id": "S07",
+    "road_name": "Pine Hollow",
+    "official_speed_limit": 60,
+    "road_type": "rural road",
+    "curvature": "moderate",
+    "surface": "wet",
+    "visibility_m": 900,
+    "weather": "cloudy",
+    "construction": true,
+    "lat": 54.8887,
+    "lon": -2.116545,
+    "route_ids": [
+      "R2"
+    ]
+  },
+  {
+    "id": "S08",
+    "road_name": "Cairn Pass",
+    "official_speed_limit": 60,
+    "road_type": "minor highway",
+    "curvature": "gentle",
+    "surface": "damaged",
+    "visibility_m": 650,
+    "weather": "light rain",
+    "construction": false,
+    "lat": 54.89015,
+    "lon": -2.117252,
+    "route_ids": [
+      "R3"
+    ]
+  },
+  {
+    "id": "S09",
+    "road_name": "East Farm Track",
+    "official_speed_limit": 80,
+    "road_type": "mountain pass",
+    "curvature": "straight",
+    "surface": "damp",
+    "visibility_m": 450,
+    "weather": "heavy rain",
+    "construction": false,
+    "lat": 54.8916,
+    "lon": -2.118262,
+    "route_ids": [
+      "R4"
+    ]
+  },
+  {
+    "id": "S10",
+    "road_name": "Reservoir Road",
+    "official_speed_limit": 60,
+    "road_type": "rural road",
+    "curvature": "sharp",
+    "surface": "gravel",
+    "visibility_m": 250,
+    "weather": "fog",
+    "construction": false,
+    "lat": 54.89305,
+    "lon": -2.119464,
+    "route_ids": [
+      "R5"
+    ]
+  },
+  {
+    "id": "S11",
+    "road_name": "Birchwood Rise",
+    "official_speed_limit": 60,
+    "road_type": "minor highway",
+    "curvature": "moderate",
+    "surface": "dry",
+    "visibility_m": 1200,
+    "weather": "clear",
+    "construction": false,
+    "lat": 54.8945,
+    "lon": -2.120724,
+    "route_ids": [
+      "R1"
+    ]
+  },
+  {
+    "id": "S12",
+    "road_name": "Stonebridge Lane",
+    "official_speed_limit": 60,
+    "road_type": "mountain pass",
+    "curvature": "gentle",
+    "surface": "wet",
+    "visibility_m": 900,
+    "weather": "cloudy",
+    "construction": false,
+    "lat": 54.89595,
+    "lon": -2.121905,
+    "route_ids": [
+      "R2"
+    ]
+  },
+  {
+    "id": "S13",
+    "road_name": "High Fell Route",
+    "official_speed_limit": 80,
+    "road_type": "rural road",
+    "curvature": "straight",
+    "surface": "damaged",
+    "visibility_m": 650,
+    "weather": "light rain",
+    "construction": false,
+    "lat": 54.8974,
+    "lon": -2.122876,
+    "route_ids": [
+      "R3"
+    ]
+  },
+  {
+    "id": "S14",
+    "road_name": "Mill Creek Road",
+    "official_speed_limit": 60,
+    "road_type": "minor highway",
+    "curvature": "sharp",
+    "surface": "damp",
+    "visibility_m": 450,
+    "weather": "heavy rain",
+    "construction": false,
+    "lat": 54.89885,
+    "lon": -2.12353,
+    "route_ids": [
+      "R4"
+    ]
+  },
+  {
+    "id": "S15",
+    "road_name": "Greystone Way",
+    "official_speed_limit": 60,
+    "road_type": "mountain pass",
+    "curvature": "moderate",
+    "surface": "gravel",
+    "visibility_m": 250,
+    "weather": "fog",
+    "construction": true,
+    "lat": 54.9003,
+    "lon": -2.123796,
+    "route_ids": [
+      "R5"
+    ]
+  },
+  {
+    "id": "S16",
+    "road_name": "South Moor Spur",
+    "official_speed_limit": 60,
+    "road_type": "rural road",
+    "curvature": "gentle",
+    "surface": "dry",
+    "visibility_m": 1200,
+    "weather": "clear",
+    "construction": false,
+    "lat": 54.90175,
+    "lon": -2.123644,
+    "route_ids": [
+      "R1"
+    ]
+  },
+  {
+    "id": "S17",
+    "road_name": "Windmill Straight",
+    "official_speed_limit": 80,
+    "road_type": "minor highway",
+    "curvature": "straight",
+    "surface": "wet",
+    "visibility_m": 900,
+    "weather": "cloudy",
+    "construction": false,
+    "lat": 54.9032,
+    "lon": -2.123091,
+    "route_ids": [
+      "R2"
+    ]
+  },
+  {
+    "id": "S18",
+    "road_name": "Beacon Hill Road",
+    "official_speed_limit": 60,
+    "road_type": "mountain pass",
+    "curvature": "sharp",
+    "surface": "damaged",
+    "visibility_m": 650,
+    "weather": "light rain",
+    "construction": false,
+    "lat": 54.90465,
+    "lon": -2.122197,
+    "route_ids": [
+      "R3"
+    ]
+  },
+  {
+    "id": "S19",
+    "road_name": "Granite Cut",
+    "official_speed_limit": 60,
+    "road_type": "rural road",
+    "curvature": "moderate",
+    "surface": "damp",
+    "visibility_m": 450,
+    "weather": "heavy rain",
+    "construction": false,
+    "lat": 54.9061,
+    "lon": -2.121062,
+    "route_ids": [
+      "R4"
+    ]
+  },
+  {
+    "id": "S20",
+    "road_name": "Valley Return",
+    "official_speed_limit": 60,
+    "road_type": "minor highway",
+    "curvature": "gentle",
+    "surface": "gravel",
+    "visibility_m": 250,
+    "weather": "fog",
+    "construction": false,
+    "lat": 54.90755,
+    "lon": -2.11981,
+    "route_ids": [
+      "R5"
+    ]
+  }
+]

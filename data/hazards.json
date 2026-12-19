@@ -1,0 +1,602 @@
+[
+  {
+    "id": "H01",
+    "type": "Sharp curve",
+    "severity": 2,
+    "distance_km": 0.22,
+    "route_ids": [
+      "R1"
+    ],
+    "lat": 54.88,
+    "lon": -2.12,
+    "road_name": "North Ridge Approach",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "dry",
+    "weather": "clear",
+    "visibility_m": 1200,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H02",
+    "type": "Road construction",
+    "severity": 3,
+    "distance_km": 0.26,
+    "route_ids": [
+      "R2"
+    ],
+    "lat": 54.88435,
+    "lon": -2.116802,
+    "road_name": "West Fell Link",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "damp",
+    "weather": "heavy rain",
+    "visibility_m": 450,
+    "construction": true,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H03",
+    "type": "Slippery road",
+    "severity": 4,
+    "distance_km": 0.3,
+    "route_ids": [
+      "R3"
+    ],
+    "lat": 54.8887,
+    "lon": -2.116545,
+    "road_name": "Pine Hollow",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "moderate",
+    "surface": "wet",
+    "weather": "heavy rain",
+    "visibility_m": 900,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H04",
+    "type": "Speed limit change",
+    "severity": 5,
+    "distance_km": 0.22,
+    "route_ids": [
+      "R4"
+    ],
+    "lat": 54.89305,
+    "lon": -2.119464,
+    "road_name": "Reservoir Road",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "gravel",
+    "weather": "fog",
+    "visibility_m": 250,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H05",
+    "type": "Pothole",
+    "severity": 3,
+    "distance_km": 0.26,
+    "route_ids": [
+      "R5"
+    ],
+    "lat": 54.8974,
+    "lon": -2.122876,
+    "road_name": "High Fell Route",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "straight",
+    "surface": "damaged",
+    "weather": "light rain",
+    "visibility_m": 650,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H06",
+    "type": "Poor visibility",
+    "severity": 4,
+    "distance_km": 0.59,
+    "route_ids": [
+      "R1"
+    ],
+    "lat": 54.90175,
+    "lon": -2.123644,
+    "road_name": "South Moor Spur",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "dry",
+    "weather": "clear",
+    "visibility_m": 1200,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H07",
+    "type": "Flooded shoulder",
+    "severity": 2,
+    "distance_km": 0.51,
+    "route_ids": [
+      "R2"
+    ],
+    "lat": 54.9061,
+    "lon": -2.121062,
+    "road_name": "Granite Cut",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "moderate",
+    "surface": "damp",
+    "weather": "heavy rain",
+    "visibility_m": 450,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H08",
+    "type": "Loose gravel",
+    "severity": 3,
+    "distance_km": 0.55,
+    "route_ids": [
+      "R3"
+    ],
+    "lat": 54.88145,
+    "lon": -2.118757,
+    "road_name": "Heather Vale",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "wet",
+    "weather": "cloudy",
+    "visibility_m": 900,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H09",
+    "type": "Animal crossing",
+    "severity": 4,
+    "distance_km": 0.59,
+    "route_ids": [
+      "R4"
+    ],
+    "lat": 54.8858,
+    "lon": -2.116307,
+    "road_name": "Moorland Crossing",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "straight",
+    "surface": "wet",
+    "weather": "fog",
+    "visibility_m": 250,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H10",
+    "type": "Accident-prone area",
+    "severity": 5,
+    "distance_km": 0.51,
+    "route_ids": [
+      "R5"
+    ],
+    "lat": 54.89015,
+    "lon": -2.117252,
+    "road_name": "Cairn Pass",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "damaged",
+    "weather": "light rain",
+    "visibility_m": 650,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H11",
+    "type": "Sharp curve",
+    "severity": 3,
+    "distance_km": 0.84,
+    "route_ids": [
+      "R1"
+    ],
+    "lat": 54.8945,
+    "lon": -2.120724,
+    "road_name": "Birchwood Rise",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "dry",
+    "weather": "heavy rain",
+    "visibility_m": 1200,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H12",
+    "type": "Road construction",
+    "severity": 4,
+    "distance_km": 0.88,
+    "route_ids": [
+      "R2"
+    ],
+    "lat": 54.89885,
+    "lon": -2.12353,
+    "road_name": "Mill Creek Road",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "damp",
+    "weather": "heavy rain",
+    "visibility_m": 450,
+    "construction": true,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H13",
+    "type": "Slippery road",
+    "severity": 2,
+    "distance_km": 0.8,
+    "route_ids": [
+      "R3"
+    ],
+    "lat": 54.9032,
+    "lon": -2.123091,
+    "road_name": "Windmill Straight",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "straight",
+    "surface": "wet",
+    "weather": "cloudy",
+    "visibility_m": 900,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H14",
+    "type": "Speed limit change",
+    "severity": 3,
+    "distance_km": 0.84,
+    "route_ids": [
+      "R4"
+    ],
+    "lat": 54.90755,
+    "lon": -2.11981,
+    "road_name": "Valley Return",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "gravel",
+    "weather": "fog",
+    "visibility_m": 250,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H15",
+    "type": "Pothole",
+    "severity": 4,
+    "distance_km": 0.88,
+    "route_ids": [
+      "R5"
+    ],
+    "lat": 54.8829,
+    "lon": -2.11765,
+    "road_name": "Old Quarry Road",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "moderate",
+    "surface": "wet",
+    "weather": "light rain",
+    "visibility_m": 650,
+    "construction": false,
+    "road_type": "mountain pass"
+  },
+  {
+    "id": "H16",
+    "type": "Poor visibility",
+    "severity": 5,
+    "distance_km": 1.09,
+    "route_ids": [
+      "R1"
+    ],
+    "lat": 54.88725,
+    "lon": -2.116217,
+    "road_name": "Riverside Bend",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "dry",
+    "weather": "clear",
+    "visibility_m": 1200,
+    "construction": false,
+    "road_type": "mountain pass"
+  },
+  {
+    "id": "H17",
+    "type": "Flooded shoulder",
+    "severity": 3,
+    "distance_km": 1.13,
+    "route_ids": [
+      "R2"
+    ],
+    "lat": 54.8916,
+    "lon": -2.118262,
+    "road_name": "East Farm Track",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "straight",
+    "surface": "damp",
+    "weather": "heavy rain",
+    "visibility_m": 450,
+    "construction": false,
+    "road_type": "mountain pass"
+  },
+  {
+    "id": "H18",
+    "type": "Loose gravel",
+    "severity": 4,
+    "distance_km": 1.17,
+    "route_ids": [
+      "R3"
+    ],
+    "lat": 54.89595,
+    "lon": -2.121905,
+    "road_name": "Stonebridge Lane",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "wet",
+    "weather": "cloudy",
+    "visibility_m": 900,
+    "construction": false,
+    "road_type": "mountain pass"
+  },
+  {
+    "id": "H19",
+    "type": "Animal crossing",
+    "severity": 2,
+    "distance_km": 1.09,
+    "route_ids": [
+      "R4"
+    ],
+    "lat": 54.9003,
+    "lon": -2.123796,
+    "road_name": "Greystone Way",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "moderate",
+    "surface": "gravel",
+    "weather": "heavy rain",
+    "visibility_m": 250,
+    "construction": false,
+    "road_type": "mountain pass"
+  },
+  {
+    "id": "H20",
+    "type": "Accident-prone area",
+    "severity": 3,
+    "distance_km": 1.13,
+    "route_ids": [
+      "R5"
+    ],
+    "lat": 54.90465,
+    "lon": -2.122197,
+    "road_name": "Beacon Hill Road",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "damaged",
+    "weather": "light rain",
+    "visibility_m": 650,
+    "construction": false,
+    "road_type": "mountain pass"
+  },
+  {
+    "id": "H21",
+    "type": "Sharp curve",
+    "severity": 4,
+    "distance_km": 1.46,
+    "route_ids": [
+      "R1"
+    ],
+    "lat": 54.88,
+    "lon": -2.12,
+    "road_name": "North Ridge Approach",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "wet",
+    "weather": "clear",
+    "visibility_m": 1200,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H22",
+    "type": "Road construction",
+    "severity": 5,
+    "distance_km": 1.38,
+    "route_ids": [
+      "R2"
+    ],
+    "lat": 54.88435,
+    "lon": -2.116802,
+    "road_name": "West Fell Link",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "damp",
+    "weather": "heavy rain",
+    "visibility_m": 450,
+    "construction": true,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H23",
+    "type": "Slippery road",
+    "severity": 3,
+    "distance_km": 1.42,
+    "route_ids": [
+      "R3"
+    ],
+    "lat": 54.8887,
+    "lon": -2.116545,
+    "road_name": "Pine Hollow",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "moderate",
+    "surface": "wet",
+    "weather": "cloudy",
+    "visibility_m": 900,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H24",
+    "type": "Speed limit change",
+    "severity": 4,
+    "distance_km": 1.46,
+    "route_ids": [
+      "R4"
+    ],
+    "lat": 54.89305,
+    "lon": -2.119464,
+    "road_name": "Reservoir Road",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "gravel",
+    "weather": "fog",
+    "visibility_m": 250,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H25",
+    "type": "Pothole",
+    "severity": 2,
+    "distance_km": 1.38,
+    "route_ids": [
+      "R5"
+    ],
+    "lat": 54.8974,
+    "lon": -2.122876,
+    "road_name": "High Fell Route",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "straight",
+    "surface": "damaged",
+    "weather": "light rain",
+    "visibility_m": 650,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H26",
+    "type": "Poor visibility",
+    "severity": 3,
+    "distance_km": 1.71,
+    "route_ids": [
+      "R1"
+    ],
+    "lat": 54.90175,
+    "lon": -2.123644,
+    "road_name": "South Moor Spur",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "dry",
+    "weather": "clear",
+    "visibility_m": 1200,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H27",
+    "type": "Flooded shoulder",
+    "severity": 4,
+    "distance_km": 1.75,
+    "route_ids": [
+      "R2"
+    ],
+    "lat": 54.9061,
+    "lon": -2.121062,
+    "road_name": "Granite Cut",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "moderate",
+    "surface": "wet",
+    "weather": "heavy rain",
+    "visibility_m": 450,
+    "construction": false,
+    "road_type": "rural road"
+  },
+  {
+    "id": "H28",
+    "type": "Loose gravel",
+    "severity": 5,
+    "distance_km": 1.67,
+    "route_ids": [
+      "R3"
+    ],
+    "lat": 54.88145,
+    "lon": -2.118757,
+    "road_name": "Heather Vale",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "sharp",
+    "surface": "wet",
+    "weather": "cloudy",
+    "visibility_m": 900,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H29",
+    "type": "Animal crossing",
+    "severity": 3,
+    "distance_km": 1.71,
+    "route_ids": [
+      "R4"
+    ],
+    "lat": 54.8858,
+    "lon": -2.116307,
+    "road_name": "Moorland Crossing",
+    "verified": false,
+    "confidence_label": "Predefined demo record",
+    "curvature": "straight",
+    "surface": "gravel",
+    "weather": "fog",
+    "visibility_m": 250,
+    "construction": false,
+    "road_type": "minor highway"
+  },
+  {
+    "id": "H30",
+    "type": "Accident-prone area",
+    "severity": 4,
+    "distance_km": 1.75,
+    "route_ids": [
+      "R5"
+    ],
+    "lat": 54.89015,
+    "lon": -2.117252,
+    "road_name": "Cairn Pass",
+    "verified": true,
+    "confidence_label": "Predefined demo record",
+    "curvature": "gentle",
+    "surface": "damaged",
+    "weather": "light rain",
+    "visibility_m": 650,
+    "construction": false,
+    "road_type": "minor highway"
+  }
+]

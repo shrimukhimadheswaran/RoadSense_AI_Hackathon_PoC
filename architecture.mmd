@@ -1,0 +1,11 @@
+flowchart LR
+  Driver[Driver / evaluator] --> Web[React + TypeScript + Vite cockpit]
+  Web --> Map[Leaflet + OpenStreetMap tiles]
+  Web --> API[FastAPI REST API]
+  Web --> Speech[Browser Web Speech API]
+  API --> Engine[Explainable rule-based speed engine]
+  API --> Service[Route / hazard / simulation services]
+  API --> SQLite[(SQLite reports + journeys)]
+  Service --> Demo[(Synthetic JSON + CSV data)]
+  Web --> Charts[Recharts analytics]
+  API --> CSV[Journey CSV export]

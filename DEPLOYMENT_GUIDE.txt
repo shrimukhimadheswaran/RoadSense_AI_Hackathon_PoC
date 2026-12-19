@@ -1,0 +1,28 @@
+RoadSense AI — DEPLOYMENT GUIDE
+
+STATUS
+This package is deployment-ready source, but no external deployment has been performed. No public website URL is claimed. Add the actual provider URL only after deploy succeeds and a public health check is verified.
+
+RECOMMENDED SIMPLE PUBLIC DEPLOYMENT (Render, Docker + persistent disk)
+1. Push the project directory to a Git repository you control. Do not commit `.env`, user reports, local database files, or credentials.
+2. In Render, create a new Blueprint from the repository root. The included `render.yaml` builds the Dockerfile, starts the FastAPI production adapter, exposes its `/health` endpoint, and requests a 1 GB persistent disk at `/var/data` for SQLite.
+3. Confirm the plan, disk availability, region and current provider pricing before creating the service. Free compute availability/terms change; persistent disks may require a paid plan. `render.yaml` is an example configuration, not a promise of free perpetual hosting.
+4. Confirm environment variable `DATABASE_URL=/var/data/roadsense.db`. The Docker container runs the Vite production build as static assets behind FastAPI. The server honors the platform `PORT` variable.
+5. Wait for image build and service readiness. Verify `https://<actual-service-host>/health` returns HTTP 200 JSON and that `/` loads the application. Test a recommendation, submit a demo report, restart/redeploy the service, and confirm the record survives on the persistent disk.
+6. Add the actual verified application URL to README.txt and hackathon submission links after publication. Optionally configure a custom domain in provider settings and add provider-required DNS records.
+
+ALTERNATIVE: SEPARATE STATIC FRONTEND AND PYTHON API
+1. Build the client: `corepack pnpm install --frozen-lockfile && corepack pnpm build`.
+2. Publish `dist/` to a static host (for example Cloudflare Pages). Configure its SPA fallback to `/index.html`.
+3. Deploy `backend.app.production:app` using the included Dockerfile to a Python container host. Configure a persistent mounted volume and set `DATABASE_URL` to a writable file path on that volume. `PORT` must be provided by the host. Health endpoint: `/health`.
+4. Configure the static host's `/api/*` proxy to the actual backend origin; the current `vite.config.ts` proxy is development-only. Restrict backend CORS to the exact static website origin before a public launch. Then verify API operations across the public frontend/API origins.
+5. Configure any public route or API rewrite in the host's routing panel and verify SPA refresh, `/api/overview`, image upload and CSV download.
+
+DATABASE AND PERSISTENCE
+The app defaults to `backend/roadsense.db` for local use. Override using `DATABASE_URL` (for SQLite, a filesystem path such as `/var/data/roadsense.db` or a `sqlite:///...` URL). Production container root filesystems can be ephemeral: mount a persistent disk and point the variable inside the mount. Back up the database regularly, restrict access to backups, and test restoration. SQLite is appropriate for this low-write single-instance PoC; for multiple replicas or substantial write concurrency, migrate the small repository layer to managed Postgres/MySQL and use connection pooling. No database is bundled with user records; the app initializes its schema on first startup.
+
+MAINTENANCE
+Keep the OS/container base and dependency lockfiles current; review security advisories; test upgrades with a database copy; monitor provider logs and disk usage; verify health/readiness after deploy; rotate any future secrets; make backups before schema changes; and review road/hazard data provenance and public privacy notices before accepting real submissions. User-uploaded images are stored in SQLite and should be access-controlled and size-limited. Admin verification is currently unauthenticated demo functionality: do not expose report moderation to the public unchanged. Configure domain HTTPS, CORS, backups, authentication/authorization and abuse controls before collecting real-world reports.
+
+ENVIRONMENT
+`PORT` is the HTTP listen port (default 3000 in container, 8000 for local FastAPI). `DATABASE_URL` selects SQLite location. `.env.example` shows local values; copy values into the hosting control panel, never commit production `.env`. No external paid API key is required for the demonstration. OSM tiles and browser voice are external/browser-provided features and can be unavailable.

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "R1",
+    "name": "North Ridge \u00b7 Direct",
+    "distance_km": 16.4,
+    "estimated_minutes": 19,
+    "hazard_count": 6,
+    "high_severity_count": 3,
+    "visibility_score": 94,
+    "construction_zones": 0,
+    "road_surface": "Mixed \u00b7 damp sections",
+    "safety_score": 50,
+    "route_label": "Fastest",
+    "segment_ids": [
+      "S01",
+      "S06",
+      "S11",
+      "S16"
+    ],
+    "path": [
+      [
+        54.88,
+        -2.12
+      ],
+      [
+        54.88725,
+        -2.116217
+      ],
+      [
+        54.8945,
+        -2.120724
+      ],
+      [
+        54.90175,
+        -2.123644
+      ]
+    ]
+  },
+  {
+    "id": "R2",
+    "name": "Heather Vale \u00b7 Clearer",
+    "distance_km": 18.5,
+    "estimated_minutes": 22,
+    "hazard_count": 6,
+    "high_severity_count": 3,
+    "visibility_score": 87,
+    "construction_zones": 3,
+    "road_surface": "Mostly dry",
+    "safety_score": 47,
+    "route_label": "Best visibility",
+    "segment_ids": [
+      "S02",
+      "S07",
+      "S12",
+      "S17"
+    ],
+    "path": [
+      [
+        54.88145,
+        -2.118757
+      ],
+      [
+        54.8887,
+        -2.116545
+      ],
+      [
+        54.89595,
+        -2.121905
+      ],
+      [
+        54.9032,
+        -2.123091
+      ]
+    ]
+  },
+  {
+    "id": "R3",
+    "name": "Quarry Loop \u00b7 Shortest",
+    "distance_km": 20.6,
+    "estimated_minutes": 24,
+    "hazard_count": 6,
+    "high_severity_count": 3,
+    "visibility_score": 80,
+    "construction_zones": 0,
+    "road_surface": "Mixed \u00b7 damp sections",
+    "safety_score": 44,
+    "route_label": "Fewest hazards",
+    "segment_ids": [
+      "S03",
+      "S08",
+      "S13",
+      "S18"
+    ],
+    "path": [
+      [
+        54.8829,
+        -2.11765
+      ],
+      [
+        54.89015,
+        -2.117252
+      ],
+      [
+        54.8974,
+        -2.122876
+      ],
+      [
+        54.90465,
+        -2.122197
+      ]
+    ]
+  },
+  {
+    "id": "R4",
+    "name": "Riverside \u00b7 Fewer works",
+    "distance_km": 22.7,
+    "estimated_minutes": 27,
+    "hazard_count": 6,
+    "high_severity_count": 3,
+    "visibility_score": 73,
+    "construction_zones": 0,
+    "road_surface": "Mostly dry",
+    "safety_score": 42,
+    "route_label": "Fewer works",
+    "segment_ids": [
+      "S04",
+      "S09",
+      "S14",
+      "S19"
+    ],
+    "path": [
+      [
+        54.88435,
+        -2.116802
+      ],
+      [
+        54.8916,
+        -2.118262
+      ],
+      [
+        54.89885,
+        -2.12353
+      ],
+      [
+        54.9061,
+        -2.121062
+      ]
+    ]
+  },
+  {
+    "id": "R5",
+    "name": "High Fell \u00b7 Scenic",
+    "distance_km": 24.8,
+    "estimated_minutes": 30,
+    "hazard_count": 6,
+    "high_severity_count": 3,
+    "visibility_score": 66,
+    "construction_zones": 0,
+    "road_surface": "Mixed \u00b7 damp sections",
+    "safety_score": 42,
+    "route_label": "Alternate route",
+    "segment_ids": [
+      "S05",
+      "S10",
+      "S15",
+      "S20"
+    ],
+    "path": [
+      [
+        54.8858,
+        -2.116307
+      ],
+      [
+        54.89305,
+        -2.119464
+      ],
+      [
+        54.9003,
+        -2.123796
+      ],
+      [
+        54.90755,
+        -2.11981
+      ]
+    ]
+  }
+]

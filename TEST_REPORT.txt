@@ -1,0 +1,18 @@
+RoadSense AI — TEST REPORT
+
+Verification date: 2026-12-19
+
+Results
+- Frontend dependencies: `corepack pnpm install --frozen-lockfile` succeeded.
+- Frontend production build and TypeScript project checks: `corepack pnpm build` succeeded (Vite 8.4.4; 1,983 modules transformed).
+- Build note: Vite reported the generated JavaScript chunk at 820.03 kB minified / 229.66 kB gzip, above its 500 kB advisory threshold. The build completed successfully; route-level lazy loading/code splitting has not been added.
+- Backend automated integration tests: `.venv/bin/pytest -q` — 6 passed in 0.67 s. Coverage exercises health, seed-data minimum counts, speed-limit ceiling and explanation factors, hazard horizon filtering/order, five-route comparison and analytics, pending/verified community report handling with image-attachment persistence in isolated SQLite, and journey save/CSV export.
+- Test warning: Starlette TestClient emits one dependency deprecation warning for `anyio.abc.BlockingPortal`; it did not fail tests.
+- Live development smoke test: frontend `/` returned HTTP 200; `/manus-routes.json` returned 6 route records; FastAPI `/health` returned `status: ok`; `/api/overview` returned 20 segments, 30 hazards and 5 routes.
+- Recommendation smoke test: request with 80 km/h official limit, sharp curvature, severity 4, and 350 m produced advisory 15 km/h, official limit 80 km/h, critical risk, and 3 contributing factors. Output remained below the supplied official limit. This intentionally conservative prototype result demonstrates the configured rule model; it is not a certified calculation.
+
+Scope and limitations
+- Verified with production compilation, isolated backend integration tests and HTTP smoke requests. A visual browser-driven end-to-end pass across every interaction was not run.
+- Actual provider deployment, public URL, long-duration database durability on a hosted provider, real GPS/weather integration and multi-user authorization are not verified. The deployment guide documents persistence requirements.
+- All route/hazard/condition coordinates and records are synthetic. Map tiles are fetched from OpenStreetMap and require internet. Voice uses browser Web Speech support.
+- Demo admin verification has no authentication. Secure the moderation API before collecting real public reports.
